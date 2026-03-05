@@ -1,0 +1,11 @@
+{
+  "name": "json2ts",
+  "version": "1.0.0",
+  "description": "Simple JSON to TypeScript interface generator",
+  "main": "index.js",
+  "bin": {
+    "json2ts": "./index.js"
+  },
+  "keywords": ["json", "typescript", "interface", "cli"],
+  "license": "MIT"
+}
